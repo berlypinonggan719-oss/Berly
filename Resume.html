@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berly Pinonggan | WordPress Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0b1120;
+    --card:rgba(255,255,255,0.05);
+    --accent:#00f5ff;
+    --accent2:#7c3aed;
+    --text:#e2e8f0;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Outfit',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:radial-gradient(circle at top left,#111827,#0b1120 60%);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+/* Animated Background Glow */
+body::before{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,var(--accent),transparent 70%);
+    top:-200px;
+    left:-200px;
+    filter:blur(150px);
+    opacity:0.4;
+    animation:moveGlow 12s infinite alternate ease-in-out;
+    z-index:-1;
+}
+
+@keyframes moveGlow{
+    from{transform:translate(0,0);}
+    to{transform:translate(200px,150px);}
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:80px 0;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:100px 0;
+}
+
+header h1{
+    font-size:52px;
+    font-weight:700;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:glowText 3s infinite alternate;
+}
+
+@keyframes glowText{
+    from{text-shadow:0 0 10px var(--accent);}
+    to{text-shadow:0 0 25px var(--accent2);}
+}
+
+header p{
+    color:var(--muted);
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* SECTION */
+.section{
+    margin-bottom:100px;
+}
+
+.section h2{
+    font-size:28px;
+    margin-bottom:40px;
+    position:relative;
+}
+
+.section h2::after{
+    content:"";
+    position:absolute;
+    bottom:-10px;
+    left:0;
+    width:60px;
+    height:3px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+}
+
+/* CARD */
+.card{
+    background:var(--card);
+    backdrop-filter:blur(20px);
+    padding:30px;
+    border-radius:16px;
+    margin-bottom:25px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 0 30px rgba(0,245,255,0.3);
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    width:150%;
+    height:150%;
+    background:linear-gradient(120deg,transparent,rgba(0,245,255,0.2),transparent);
+    transform:rotate(25deg);
+    top:-100%;
+    left:-100%;
+    transition:0.6s;
+}
+
+.card:hover::before{
+    top:100%;
+    left:100%;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    padding:12px 20px;
+    border-radius:30px;
+    border:1px solid var(--accent);
+    color:var(--accent);
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:var(--accent);
+    color:#000;
+    box-shadow:0 0 20px var(--accent);
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    color:#000;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    font-weight:600;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px var(--accent2);
+}
+
+/* CONTACT */
+.contact p{
+    margin-bottom:10px;
+    color:var(--muted);
+}
+
+footer{
+    text-align:center;
+    padding:50px 0;
+    color:var(--muted);
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Berly Pinonggan</h1>
+    <p>WordPress Front-End Developer | Amazon SEO Specialist</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<div class="container">
+
+<section class="section">
+<h2>Profile</h2>
+<div class="card">
+Detail-oriented WordPress Front-End Developer and Amazon Product Lister with over 2 years of combined experience in website development and e-commerce support. Specialized in Divi, Elementor, SEO optimization, and Amazon listing enhancement.
+</div>
+</section>
+
+<section class="section">
+<h2>Work Experience</h2>
+
+<div class="card">
+<h3>Front-End Developer (WordPress)</h3>
+<p><small>Freelance | 2023 – 2024</small></p>
+<ul>
+<li>Built responsive WordPress websites using Divi & Elementor</li>
+<li>Optimized layouts for speed and SEO</li>
+<li>Handled plugin integrations and UI enhancements</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Amazon Product Lister</h3>
+<p><small>2022 – 2023</small></p>
+<ul>
+<li>Created SEO-optimized product listings</li>
+<li>Conducted keyword research</li>
+<li>Managed product variations and pricing</li>
+</ul>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">WordPress</div>
+<div class="skill">Divi</div>
+<div class="skill">Elementor</div>
+<div class="skill">Amazon SEO</div>
+<div class="skill">Keyword Research</div>
+<div class="skill">UI Design</div>
+</div>
+</section>
+
+<section class="section contact" id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p><strong>Phone:</strong> +63 965 570 7503</p>
+<p><strong>Email:</strong> berlypinonggan719@gmail.com</p>
+<p><strong>Location:</strong> Iligan City, Philippines</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+© 2026 Berly Pinonggan | Modern Resume Website
+</footer>
+
+<script>
+// Scroll reveal animation
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll',()=>{
+    const trigger = window.innerHeight * 0.85;
+    cards.forEach(card=>{
+        const top = card.getBoundingClientRect().top;
+        if(top < trigger){
+            card.style.opacity="1";
+            card.style.transform="translateY(0)";
+        }
+    });
+});
+
+cards.forEach(card=>{
+    card.style.opacity="0";
+    card.style.transform="translateY(40px)";
+    card.style.transition="0.6s ease";
+});
+</script>
+
+</body>
+</html>
